@@ -1,4 +1,3 @@
-
 # Exports
 
 So here, we have exports can be called for any resource from client side.
@@ -268,7 +267,7 @@ exports['FTools']:CreatePickup(
 
 ## ShowNotification
 
-Shoaw a notification
+Show a notification
 
 **Parameters:**
 - Text (string): Notification text
