@@ -15,6 +15,10 @@ Create a marker event
 -   Color (object {R, G, B}): RGB color
 -   MaxDistance (float): Max distance to see the marker
 
+**Result:**
+
+ - created (bool): Correctly Created
+
 *Example:*
 ```lua
 exports['FTools']:CreateMarkerEventExtended(
@@ -41,6 +45,10 @@ Create a marker event with more options
 - BobUpAndDown (bool): Make the marker go up and down
 - FaceCamera (bool): Make the marker always facing the camera
 - rotate (bool): Make the marker rotate
+
+**Result:**
+
+ - created (bool): Correctly Created
 
 *Example:*
 ```lua
@@ -82,6 +90,10 @@ Add a 3D text to a marker
 - Pos (Vector3): Position relative to the marker
 - MaxDistance (float): Max distance to see the text
 
+**Result:**
+
+ - added (bool): Correctly Added
+
 *Example:*
 ```lua
 exports['FTools']:AddTextToMarkerEvent(
@@ -107,6 +119,10 @@ Add an event action to a marker
 - HelpText (string): Help text display when can be triggered
 - Callback (string / function): event or callback to trigger
 - Params (dynamic): parameter to send to the event or callback
+
+**Result:**
+
+ - added (bool): Correctly Added
 
 *Example:*
 ```lua
@@ -134,6 +150,10 @@ Create a 3D text
 - Scale (Vector2): 2D scale
 - Pos (Vector3): World position
 - MaxDistance (float): Max distance to see the text
+
+**Result:**
+
+ - created (bool): Correctly Created
 
 *Example:*
 ```lua
@@ -173,6 +193,10 @@ Create an area
 - Params (dynamic): parameter to send to the event or callback
 - Debug (bool): Display the area to debug
 
+**Result:**
+
+ - created (bool): Correctly Created
+
 *Example:*
 ```lua
 exports['FTools']:CreateArea(
@@ -193,6 +217,18 @@ exports['FTools']:CreateArea(
 )
 ```
 
+## DeleteArea
+
+Delete an area
+
+**Parameters:**
+- Identifier (string): Area identifier
+
+*Example:*
+```lua
+exports['FTools']:DeleteArea("sphere")
+```
+
 ## CreatePickup
 
 Create a pickup
@@ -208,6 +244,10 @@ Create a pickup
 - HelpText (string): Help text display when can be triggered
 - Callback (string / function): event or callback to trigger
 - Params (dynamic): parameter to send to the event or callback
+
+**Result:**
+
+ - created (bool): Correctly Created
 
 *Example:*
 ```lua
