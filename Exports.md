@@ -1,3 +1,4 @@
+
 # Exports
 
 So here, we have exports can be called for any resource from client side.
@@ -145,4 +146,94 @@ exports['FTools']:CreateText3D(
     { X = 123.24, Y = -624.25, Z = 206.55 },
     5.0
 )
+```
+
+## DeleteText3D
+
+Delete a 3D text
+
+**Parameters:**
+- Identifier (string): Text identifier
+
+*Example:*
+```lua
+exports['FTools']:DeleteText3D("drink_text")
+```
+
+## CreateArea
+
+Create an area
+
+**Parameters:**
+- Identifier (string): need to be unique
+- Type (int): Marker type (Sphere, Circle, Box, Custom)
+- Data (object): Shape data
+- OnEnter (string / function): On enter event or callback
+- OnExit (string / function): On exit event or callback
+- Params (dynamic): parameter to send to the event or callback
+- Debug (bool): Display the area to debug
+
+*Example:*
+```lua
+exports['FTools']:CreateArea(
+	"sphere", 
+	0, 
+	{
+        Pos = { X = 88.97, Y = -619.91, Z = 44.31 },
+        Radius = 10.0
+    }, 
+    function(text)
+        print("Enter: " .. text)
+    end, 
+    function(text)
+        print("Exit: " .. text)
+    end, 
+    "Sphere Area", 
+    true
+)
+```
+
+## CreatePickup
+
+Create a pickup
+
+**Parameters:**
+- Pos (Vector3): Position
+- Model (string): prop model
+- Dynamic (bool): is dynamic
+- OnGround (bool): Spawn on ground when spawn
+- DeleteOnAction (bool): delete when triggered
+- Action (int) : Trigger type (0: Auto / 1: Control Pressed)
+- Control (int): Control index, list  [here](https://docs.fivem.net/game-references/controls/)
+- HelpText (string): Help text display when can be triggered
+- Callback (string / function): event or callback to trigger
+- Params (dynamic): parameter to send to the event or callback
+
+*Example:*
+```lua
+local pos = GetEntityCoords(PlayerPedId(), false)
+exports['FTools']:CreatePickup(
+    { X = pos.x, Y = pos.y, Z = pos.z },
+    "prop_anim_cash_pile_01",
+    true,
+    true,
+    true,
+    1,
+    38,
+    "Press ~INPUT_PICKUP~ to get cash",
+    "GetCash",
+    "50$"
+)
+```
+
+## ShowNotification
+
+Shoaw a notification
+
+**Parameters:**
+- Text (string): Notification text
+
+*Example:*
+```lua
+exports['FTools']:ShowNotification("Hello World")
 ```
