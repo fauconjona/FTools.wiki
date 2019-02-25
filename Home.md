@@ -5,7 +5,7 @@ Like it said in the README, to use it, you can call some exported functions or u
 
 ### 3D Text 
 
-Draw a 3D text in the world.
+Draw a 3D text.
 
 **Parameters:**
 * Identifier (string): need to be unique
@@ -16,4 +16,11 @@ Draw a 3D text in the world.
 * Pos (Vector3): Position 
 * MaxDistance (float): Max distance to see the text
 
-### 
+### Marker 
+
+Draw a marker.
+
+**Parameters:**
+* Identifier (string): need to be unique
+* Type (int): Marker type, you can find them [here](https://runtime.fivem.net/doc/natives/#_0x28477EC23D892089)
+* 
