@@ -1,3 +1,4 @@
+
 So here, we have exports can be called for any resource from client side.
 
 ## CreateMarkerEvent
@@ -244,7 +245,7 @@ Create a pickup
 
 **Result:**
 
- - created (bool): Correctly Created
+ - NetHandle (int): Net Handle of the pickup prop, if any error you get `-1`
 
 *Example:*
 ```lua
@@ -261,6 +262,18 @@ exports['FTools']:CreatePickup(
     "GetCash",
     "50$"
 )
+```
+
+## DeletePickup
+
+Delete a pickup
+
+**Parameters:**
+- NetHandle (int): Net Handle of the pickup prop
+
+*Example:*
+```lua
+exports['FTools']:DeletePickup(netId)
 ```
 
 ## ShowNotification
