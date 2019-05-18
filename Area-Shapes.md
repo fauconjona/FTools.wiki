@@ -42,7 +42,8 @@ createArea 'box' {
     Type = 2,
     Data = {
         Pos1 = { X = 88.97, Y = -619.91, Z = 44.31 },
-        Pos2 = { X = 92.97, Y = -613.91, Z = 47.31 }
+        Pos2 = { X = 92.97, Y = -613.91, Z = 47.31 },
+        Angle = 90.0
     }
 }
 ```
@@ -91,6 +92,7 @@ addArea 'circle' {
 **Parameters:**
 - Pos1 (Vector3): Position of the first point
 - Pos2 (Vector3): Position of the second point
+- Angle (float): Angle in degrees
 
 *Example:*
 ```lua
@@ -98,7 +100,8 @@ addArea 'box' {
     Type = 2,
     Data = {
         Pos1 = { X = 88.97, Y = -619.91, Z = 44.31 },
-        Pos2 = { X = 92.97, Y = -613.91, Z = 47.31 }
+        Pos2 = { X = 92.97, Y = -613.91, Z = 47.31 },
+        Angle = 90.0
     }
 }
 ```
@@ -110,6 +113,7 @@ addArea 'box' {
 **Parameters:**
 - Pos1 (Vector2): Position of the first point
 - Pos2 (Vector2): Position of the second point
+- Angle (float): Angle in degrees
 
 *Example:*
 ```lua
@@ -117,7 +121,8 @@ addArea 'rectangle' {
     Type = 3,
     Data = {
         Pos1 = { X = 88.97, Y = -639.91 },
-        Pos2 = { X = 92.97, Y = -633.91 }
+        Pos2 = { X = 92.97, Y = -633.91 },
+        Angle = 90.0
     }
 }
 ```
