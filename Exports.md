@@ -215,6 +215,130 @@ exports['FTools']:CreateArea(
 )
 ```
 
+## IsEntityInArea
+
+Check if an entity is in the area
+
+**Parameters:**
+- Identifier (string): identifier of the area
+- handle (int): Handle of the entity
+
+**Result:**
+
+ - inside (bool): Enity is inside
+
+*Example:*
+```lua
+local inside = exports['FTools']:IsEntityInArea(
+	"sphere", 
+	PlayerPedId()
+)
+```
+
+## IsCoordsInArea
+
+Check if coords are in the area
+
+**Parameters:**
+- Identifier (string): identifier of the area
+- x (float)
+- y (float)
+- z (float)
+
+**Result:**
+
+ - inside (bool): Coords inside
+
+*Example:*
+```lua
+local inside = exports['FTools']:IsCoordsInArea(
+	"sphere", 
+	100.0,
+	1971.0,
+	26.48
+)
+```
+
+## GetFirstAreaEntityIsIn
+
+Get first area where the entity is in
+
+**Parameters:**
+- handle (int): Handle of the entity
+
+**Result:**
+
+ - area (string): first area
+
+*Example:*
+```lua
+local currentArea = exports['FTools']:GetFirstAreaEntityIsIn(
+	PlayerPedId()
+)
+```
+
+## GetFirstAreaCoordsIsIn
+
+Get first area where the coords are in
+
+**Parameters:**
+- x (float)
+- y (float)
+- z (float)
+
+**Result:**
+
+ - area (string): first area
+
+*Example:*
+```lua
+local currentArea = exports['FTools']:GetFirstAreaCoordsIsIn(
+	100.0,
+	1971.0,
+	26.48
+)
+```
+
+## GetAreasEntityIsIn
+
+Get all areas where the entity is in
+
+**Parameters:**
+- handle (int): Handle of the entity
+
+**Result:**
+
+ - areas (string[]): all areas
+
+*Example:*
+```lua
+local areas = exports['FTools']:GetAreasEntityIsIn(
+	PlayerPedId()
+)
+```
+
+## GetAreasCoordsIsIn
+
+Get all areas where the coords are in
+
+**Parameters:**
+- x (float)
+- y (float)
+- z (float)
+
+**Result:**
+
+ - areas (string[]): all areas
+
+*Example:*
+```lua
+local currentArea = exports['FTools']:GetAreasCoordsIsIn(
+	100.0,
+	1971.0,
+	26.48
+)
+```
+
 ## DeleteArea
 
 Delete an area
