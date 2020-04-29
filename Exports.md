@@ -19,7 +19,7 @@ Create a marker event
 
 *Example:*
 ```lua
-exports['FTools']:CreateMarkerEventExtended(
+exports['FTools']:CreateMarkerEvent(
 	"drink", 
 	27, 
 	{ X = 123.24, Y = -624.25, Z = 205.05 }, 
