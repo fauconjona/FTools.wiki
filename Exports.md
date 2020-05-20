@@ -42,7 +42,8 @@ Create a marker event with more options
 - MaxDistance (float): Max distance to see the marker
 - BobUpAndDown (bool): Make the marker go up and down
 - FaceCamera (bool): Make the marker always facing the camera
-- rotate (bool): Make the marker rotate
+- Rotate (bool): Make the marker rotate
+- AllowVehicle(bool): Allow player to see and use action if he's in any vehicle
 
 **Result:**
 
@@ -59,7 +60,8 @@ exports['FTools']:CreateMarkerEventExtended(
 	50.0,
 	false,
 	false,
-	true
+	true,
+        false
 )
 ```
 
