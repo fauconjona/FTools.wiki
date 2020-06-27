@@ -18,7 +18,7 @@ createMarkerEvent Identifier Parameters
 - (Optional) BobUpAndDown (bool): Make the marker go up and down
 - (Optional) FaceCamera (bool): Make the marker always facing the camera
 - (Optional) Rotate (bool): Make the marker rotate
-- (Optional) AllowVehicle (bool): Allow player to see and use action if he's in any vehicle
+- (Optional) Accessibility (int): Set accessibility (0 = any, 1 = not in a vehicle, 2 = inside a vehicle)
 
 
 *Example:*
