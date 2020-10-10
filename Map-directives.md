@@ -19,6 +19,8 @@ createMarkerEvent Identifier Parameters
 - (Optional) FaceCamera (bool): Make the marker always facing the camera
 - (Optional) Rotate (bool): Make the marker rotate
 - (Optional) Accessibility (int): Set accessibility (0 = any, 1 = not in a vehicle, 2 = inside a vehicle)
+- (Optional) OnEnter (string): Event triggered when enter in the marker
+- (Optional) OnExit (string): Event triggered when exit in the marker
 
 
 *Example:*
