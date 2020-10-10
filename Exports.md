@@ -44,6 +44,8 @@ Create a marker event with more options
 - FaceCamera (bool): Make the marker always facing the camera
 - Rotate (bool): Make the marker rotate
 - Accessibility(int): Set accessibility (0 = any, 1 = not in a vehicle, 2 = inside a vehicle)
+- OnEnter(string / function): Action triggered when enter the marker
+- OnExit(string / function): Action triggered when exit the marker
 
 **Result:**
 
