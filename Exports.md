@@ -170,6 +170,38 @@ exports['FTools']:CreateText3D(
 )
 ```
 
+## CreateText3DOnEntity
+
+Create a 3D text fixed to an entity
+
+**Parameters:**
+- Identifier (string): need to be unique
+- Text (string): the text to display
+- Font (int): Same as GTAV fonts
+- Color (object {R, G, B}): RGB color
+- Scale (Vector2): 2D scale
+- Pos (Vector3): Relative position
+- MaxDistance (float): Max distance to see the text
+- Entity (int): Handle of the entity
+
+**Result:**
+
+ - created (bool): Correctly Created
+
+*Example:*
+```lua
+exports['FTools']:CreateText3D(
+	"player_name", 
+	"My Name", 
+	0, 
+	{ R = 255, G = 255, B = 255 }, 
+	{ X = 0.8, Y = 0.8 }, 
+    { X = 0.0, Y = 0.0, Z = 1.2 },
+    5.0,
+    GetPlayerId()
+)
+```
+
 ## DeleteText3D
 
 Delete a 3D text
