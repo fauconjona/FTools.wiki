@@ -159,7 +159,7 @@ Create a 3D text
 
 *Example:*
 ```lua
-exports['FTools']:CreateText3D(
+exports['FTools']:CreateText3DOnEntity(
 	"drink_text", 
 	"Water", 
 	0, 
